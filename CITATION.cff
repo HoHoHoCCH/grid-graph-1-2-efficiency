@@ -1,12 +1,11 @@
 cff-version: 1.2.0
-message: "If you reference this research, please cite this manuscript."
+message: "If you reference this research, please cite the following manuscript."
 title: "Constructive Results on the 1,2-Efficiency of Grid Graphs"
 authors:
   - family-names: "Chau"
     given-names: "Ching Ho"
-type: article
 version: "1.0"
-date-released: 2026-12-05
+date-released: "2026-12-05"
 url: "https://github.com/HoHoHoCCH/grid-graph-1-2-efficiency"
 keywords:
   - graph theory
@@ -15,3 +14,12 @@ keywords:
   - domination
   - 1,2-efficiency
   - simulated annealing
+preferred-citation:
+  type: unpublished
+  title: "Constructive Results on the 1,2-Efficiency of Grid Graphs"
+  authors:
+    - family-names: "Chau"
+      given-names: "Ching Ho"
+  year: 2026
+  notes: "Preprint under review"
+  url: "https://github.com/HoHoHoCCH/grid-graph-1-2-efficiency"
