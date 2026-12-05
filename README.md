@@ -2,16 +2,12 @@
 
 # Constructive Results on the 1,2-Efficiency of Grid Graphs
 
+Author: Ching Ho Chau
+
 This repository contains a preprint of my manuscript resolving several conjectures and open problems from the paper [1,2-efficiency in grid graphs](https://doi.org/10.61091/um124-11) by Hedetniemi et al.
 The abstract is as follows:
 
-    In this note, we give constructions for 1,2-efficient dominating sets for all grid 
-    graphs $G_{m,n}$ where either $m$ or $n$ is even, and also all square grid graphs $G_{4k
-    +1, 4k+1}$. These constructions prove Conjectures 7.2, 7.3, 7.6 and also answer 
-    Problems 5.10 and 6.1 of \cite{hedetniemi2025}. We also disprove Conjecture 7.1 by 
-    establishing that $G_{32,32}$ has at least 32 non-isomorphic 1,2-efficient dominating 
-    sets. We finally discuss the use of simulated annealing in the discovery of these 
-    constructions and propose a further conjecture. 
+> In this note, we give constructions for 1,2-efficient dominating sets for all grid graphs $G_{m,n}$ where either $m$ or $n$ is even, and also all square grid graphs $G_{4k+1,4k+1}$. These constructions prove Conjectures 7.2, 7.3, 7.6 and also answer Problems 5.10 and 6.1 of Hedetniemi et al. (2025). We also disprove Conjecture 7.1 by establishing that $G_{32,32}$ has at least 32 non-isomorphic 1,2-efficient dominating sets. We finally discuss the use of simulated annealing in the discovery of these constructions and propose a further conjecture.
 
 
 The paper is currently under review by Utilitas Mathematica. Short bit about my own perspective for this paper:
