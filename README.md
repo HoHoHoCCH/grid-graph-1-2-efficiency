@@ -7,10 +7,25 @@ Author: Ching Ho Chau
 This repository contains a preprint of my manuscript resolving several conjectures and open problems from the paper [1,2-efficiency in grid graphs](https://doi.org/10.61091/um124-11) by Hedetniemi et al.
 The abstract is as follows:
 
-> In this note, we extend a previously established ring construction to square grid graphs of side length $4k+1$ and develop a two-column extension that establishes the 1,2-efficiency of all rectangular grid graphs with at least one even dimension. These results resolve Conjectures 7.2, 7.3 and 7.6, and also answer Problems 5.10 and 6.1 of \cite{hedetniemi2025}. }We also disprove Conjecture 7.1 by establishing that $G_{32,32}$ has at least 32 non-isomorphic 1,2-efficient dominating sets. We finally discuss the use of simulated annealing in the discovery of these constructions and propose two further conjectures.
+> In this note, we extend a previously established ring construction to square grid graphs of side length $4k+1$ and develop a two-column extension that establishes the 1,2-efficiency of all rectangular grid graphs with at least one even dimension. These results resolve Conjectures 7.2, 7.3 and 7.6, and also answer Problems 5.10 and 6.1 of Hedetniemi et al. (2025). We also disprove Conjecture 7.1 by establishing that $G_{32,32}$ has at least 32 non-isomorphic 1,2-efficient dominating sets. We finally discuss the use of simulated annealing in the discovery of these constructions and propose two further conjectures.
 
 
-The paper is currently under revision after feedback from Utilitas Mathematica. Short bit about my own perspective for this paper:
+The paper is currently under revision after feedback from Utilitas Mathematica. 
+
+## Computational Results
+The complete source code used to obtain the computational results in the paper is avaliable. To reproduce, install the required dependency:
+
+    pip install -r requirements.txt
+
+Then run the enumeration:
+
+    python enumeration.py
+
+Minimum and maximum side lengths can be manually adjusted in the code.
+
+
+
+Short bit about my own perspective for this paper:
 
 The research initially began as trying to discover more ways to utilize simulated annealing and other hillclimbing-related techniques in ways more than just optimisation. One good use-case that I've discovered is the quick and plentiful generation of candidate constructions that satisfy certain constraints. The choice to research 1,2-efficiency grid graphs was motivated partly due to the mathematical accessibility of the topic, the ease of generating examples that satisfy the conjectures, and my general interest in graph theory.
 
